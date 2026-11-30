@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :3015: for Floccus bookmark sync browser extension -->
+<!--- highestId :3016: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Carey</title>
@@ -5901,6 +5901,9 @@
     <title>Links</title>
     <bookmark href="https://fahc-my.sharepoint.com/personal/deepak_gupta_uvmhealth_org/_layouts/15/onedrive.aspx?ct=1650898257231&amp;or=OWA-NT&amp;cid=f2001ab2-caf4-8368-332e-ede42133d1a9&amp;ga=1&amp;view=0" id="781">
       <title>My files - OneDrive</title>
+    </bookmark>
+    <bookmark href="https://fahc.sharepoint.com/teams/VMCICCertificatesofInsurance/Shared%20Documents/Forms/AllItems.aspx?view=7&amp;id=%2Fteams%2FVMCICCertificatesofInsurance%2FShared%20Documents%2F26%2D27%20Policy%20Year%20Individual%20Staff%20COI%2FAll%20Active%20Staff%2026%2D27&amp;q=gupta&amp;viewid=bbc2f51f%2Df48c%2D49b0%2D9ede%2D2c03081da332&amp;newTargetListUrl=%2Fteams%2FVMCICCertificatesofInsurance%2FShared%20Documents&amp;viewpath=%2Fteams%2FVMCICCertificatesofInsurance%2FShared%20Documents%2FForms%2FAllItems%2Easpx&amp;ovuser=5fc09f37%2Ddc5a%2D4893%2D95c0%2Dae3bb5ef18df%2CDeepak%2EGupta%40uvmhealth%2Eorg&amp;TeamsCID=fbdc114e%2D72fe%2D48d5%2D9632%2D401de7bfb54a&amp;OR=Teams%2DHL&amp;CT=1796051812376&amp;clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNjExMDEwMDcxNiIsIkhhc0ZlZGVyYXRlZFVzZXIiOnRydWV9" id="3016">
+      <title>VMCIC Certificates of Insurance - Documents - All Active Staff 26-27 - All Documents</title>
     </bookmark>
     <bookmark href="https://fahc.sharepoint.com/teams/TuitionReimbursement/SitePages/Tuition.aspx?e=1:ffcee445ff4f4341814c93125690a378" id="2438">
       <title>Tuition and Certification Reimbursement</title>
