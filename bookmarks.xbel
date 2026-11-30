@@ -66,9 +66,6 @@
     <title>Courses</title>
     <folder id="8">
       <title>01-2026-05 AI Essentials for Business</title>
-      <bookmark href="https://jhu.instructure.com/courses/134734" id="40">
-        <title>BU.520.710.31.SU26 AI Essentials for Business</title>
-      </bookmark>
       <bookmark href="https://teams.microsoft.com/v2/" id="41">
         <title>Chat | General | Microsoft Teams</title>
       </bookmark>
@@ -92,6 +89,9 @@
       </bookmark>
       <bookmark href="https://gemini.google.com/notebook/3ad0d5d5-c81f-40f2-a4e6-c0f221f74534" id="42">
         <title>Google Gemini</title>
+      </bookmark>
+      <bookmark href="https://jhu.instructure.com/courses/134734" id="40">
+        <title>BU.520.710.31.SU26 AI Essentials for Business</title>
       </bookmark>
     </folder>
     <folder id="2470">
@@ -148,9 +148,6 @@
   </bookmark>
   <folder id="12">
     <title>CDS-PD</title>
-    <bookmark href="https://aistudio.google.com/apps/drive/1cCFe2vkYhi4gcBZDTjdSxrqDMszDNh7o?showPreview=true&amp;showAssistant=true" id="61">
-      <title>UDS-PD Gemini Pro 3.0</title>
-    </bookmark>
     <bookmark href="https://aistudio.google.com/apps/drive/1bH9dhiyaVwEc7NGzLVbML-dcMDLXKkZ_?showPreview=true&amp;showAssistant=true" id="62">
       <title>UDS-PD Gemini Pro 3.0 ChatGPT 5.2</title>
     </bookmark>
@@ -159,6 +156,9 @@
     </bookmark>
     <bookmark href="https://unified-diagnostic-system-for-parkinsonian-disord-424625806468.us-west1.run.app/" id="64">
       <title>Unified Diagnostic System for Parkinsonian Disorders</title>
+    </bookmark>
+    <bookmark href="https://aistudio.google.com/apps/drive/1cCFe2vkYhi4gcBZDTjdSxrqDMszDNh7o?showPreview=true&amp;showAssistant=true" id="61">
+      <title>UDS-PD Gemini Pro 3.0</title>
     </bookmark>
   </folder>
   <folder id="13">
@@ -574,23 +574,23 @@
     <bookmark href="https://www.dropbox.com/home/File%20requests/Deepak&apos;s%20Dropbox?oref=e" id="209">
       <title>Deepak&amp;#39;s Dropbox - Dropbox</title>
     </bookmark>
-    <bookmark href="https://secureemail.nih.gov/bds/Login.do?id=A06916857012&amp;p1=z9j0722sbhkchjgibcdldfbcgehj20" id="210">
-      <title>NIH SEFT Secure Email and File Transfer Service</title>
-    </bookmark>
-    <bookmark href="https://secure.myhealthtoolkit.com/na/vt/en/home.html" id="211">
-      <title>BCBS Vermont</title>
-    </bookmark>
-    <bookmark href="https://my.asiflex.com/?refresh=1" id="212">
-      <title>ASI Flex</title>
-    </bookmark>
     <bookmark href="https://home.nest.com/" id="213">
       <title>Log into the Nest app</title>
+    </bookmark>
+    <bookmark href="https://secureemail.nih.gov/bds/Login.do?id=A06916857012&amp;p1=z9j0722sbhkchjgibcdldfbcgehj20" id="210">
+      <title>NIH SEFT Secure Email and File Transfer Service</title>
     </bookmark>
     <bookmark href="https://curbresource.stopsuite.com/accounts/" id="214">
       <title>NO Waste Compost Curb Resource Collection Customer Portal</title>
     </bookmark>
+    <bookmark href="https://secure.myhealthtoolkit.com/na/vt/en/home.html" id="211">
+      <title>BCBS Vermont</title>
+    </bookmark>
     <bookmark href="https://catalyst.uvm.edu/psc/FSPRD/EMPLOYEE/ERP/c/NUI_FRAMEWORK.PT_LANDINGPAGE.GBL" id="149">
       <title>UVM</title>
+    </bookmark>
+    <bookmark href="https://my.asiflex.com/?refresh=1" id="212">
+      <title>ASI Flex</title>
     </bookmark>
   </folder>
   <folder id="31">
@@ -661,29 +661,29 @@
     <bookmark href="https://ttp.dhs.gov/" id="126">
       <title>Nexus</title>
     </bookmark>
-    <bookmark href="https://www.google.com/travel/flights?hl=en" id="127">
-      <title>Google Flights - Find Cheap Flight Options &amp; Track Prices</title>
-    </bookmark>
-    <bookmark href="https://watchseries.im/" id="128">
-      <title>WatchSeries - Watch Series online, Watch movies online</title>
-    </bookmark>
-    <bookmark href="https://www.google.com/android/find/" id="129">
-      <title>Find My Device Android Pixel 6a</title>
-    </bookmark>
-    <bookmark href="https://uvmoffice-my.sharepoint.com/personal/dkgupta_uvm_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fdkgupta_uvm_edu%2FDocuments%2FTransfers&amp;source=waffle" id="130">
-      <title>Transfers - OneDrive</title>
-    </bookmark>
     <bookmark href="https://www.google.com/maps/@44.4432038,-73.1860783,15z/data=!3m1!4b1!4m4!7m3!1m1!1s106313984386996392426!2e2" id="131">
       <title>Google Maps</title>
+    </bookmark>
+    <bookmark href="https://www.google.com/travel/flights?hl=en" id="127">
+      <title>Google Flights - Find Cheap Flight Options &amp; Track Prices</title>
     </bookmark>
     <bookmark href="https://www.google.com/maps/@44.4226108,-73.2111799,15z/data=!3m1!4b1!4m4!7m3!1m1!1s106313984386996392426!2e2" id="132">
       <title>Google Maps</title>
     </bookmark>
+    <bookmark href="https://watchseries.im/" id="128">
+      <title>WatchSeries - Watch Series online, Watch movies online</title>
+    </bookmark>
     <bookmark href="https://www.imdb.com/user/ur29505067/watchlist?sort=date_added%2Cdesc&amp;view=detail" id="133">
       <title>Your Watchlist - IMDb</title>
     </bookmark>
+    <bookmark href="https://www.google.com/android/find/" id="129">
+      <title>Find My Device Android Pixel 6a</title>
+    </bookmark>
     <bookmark href="https://myaccount.google.com/family/details?hl=en_US&amp;pli=1" id="134">
       <title>Google Family Link</title>
+    </bookmark>
+    <bookmark href="https://uvmoffice-my.sharepoint.com/personal/dkgupta_uvm_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fdkgupta_uvm_edu%2FDocuments%2FTransfers&amp;source=waffle" id="130">
+      <title>Transfers - OneDrive</title>
     </bookmark>
   </folder>
   <bookmark href="https://fahc-my.sharepoint.com/my?id=%2Fpersonal%2Fdeepak%5Fgupta%5Fuvmhealth%5Forg%2FDocuments%2FUVMH%2FOneNote%2FNotebooks&amp;viewid=97d67cd6%2Db090%2D435a%2Da486%2Db796fd4e4af9" id="2563">
@@ -701,65 +701,65 @@
   <bookmark href="https://tinyurl.com/" id="2418">
     <title>URL Shortener, Branded Short Links &amp; Analytics | TinyURL</title>
   </bookmark>
-  <bookmark href="https://claude.ai/code/cshk_01MpqVd8Ls6P7ouSqdevUZQX29RtZZdeMSan1ZFp8EjDVy" id="2564">
-    <title>Claude Code</title>
-  </bookmark>
-  <bookmark href="https://outlook.office.com/owa/?realm=uvmhealth.org&amp;exsvurl=1&amp;ll-cc=1033&amp;modurl=0" id="2512">
-    <title>Mail</title>
-  </bookmark>
-  <bookmark href="https://console.cloud.google.com/cloud-resource-manager" id="2408">
-    <title>Manage resources – Google Cloud console</title>
-  </bookmark>
-  <bookmark href="chrome-extension://fnaicdffflnofjppbagibeoednhnbjhg/dist/html/options.html#/options/17828674254530.7776818635072281" id="2200">
-    <title>Floccus bookmark sync</title>
-  </bookmark>
-  <bookmark href="chrome-extension://gjkddcofhiifldbllobcamllmanombji/dist/html/options.html#/options/17828704204280.26632030362925696" id="2204">
-    <title>Edge Floccus bookmark sync</title>
-  </bookmark>
-  <bookmark href="https://www.usvisascheduling.com/en-US/" id="32">
-    <title>Visa Application Home  · Customer Self-Service</title>
-  </bookmark>
-  <bookmark href="https://www.openevidence.com/visits-home?view=history" id="33">
-    <title>Visits</title>
-  </bookmark>
-  <bookmark href="https://dcvtnny.org/" id="34">
-    <title>DCVTNNY</title>
-  </bookmark>
-  <bookmark href="https://www.dropbox.com/home/File%20requests?di=left_nav_browse" id="36">
-    <title>File requests - Dropbox</title>
-  </bookmark>
-  <bookmark href="https://login.med.uvm.edu/adfs/ls/?client-request-id=3d6c97ea-191f-49c4-859e-b726f5ae9113&amp;username=&amp;wa=wsignin1.0&amp;wtrealm=urn:federation:MicrosoftOnline&amp;wctx=estsredirect%3D2%26estsrequest%3DrQIIAY2RO2_TUACFc-PEtAFBBa1UplYCMSD5df2IY6lDnAdtIE6ch4SzWI5znTiJe41jJ053JBakMiF1YEBMGRhYipiZOnXuHwBlQkhIjCRiYaNn-HTGo-88JjiaUx6yfwOpNSnWcTjKRuv2T4K7ma3l2_HB3v2vRy_fnT_69fHNvTNw00M9Opp6NOpFC7A3CEN_ojAMjsIxxiMaO45rI9rGHoNnFvMZgEsAFsmsxEtZAUIo8SLMyZIocbTFCTwUcpCyIGQpoSuLVFdAIiXJchZZnOXkutJV8k4tH4UDuAYO3BP0M7np4MAzfTwJz4i4aE_VopHvF0tqgy08sfO-2iwM5tWJ2DBa8VGrxDdytW5sUhz2Nd1sYc1ujJsDXe8X-qWn5ZEb6SGazfOqPisG-U4wfGG5jVJVrMDDekfyRnE2EihY4-ty5TkUsR0GpjYPy-aCuJbDTwS5UuHh4wuCxD46dnuXKbBM3WLTysZGZuv2bmI_8TsF3qdXrpuvlw_q451nH3bPq4tvROIizQzjabtnlFlN9Tq9oM0Ylq9NkXxSLbpuVxtahljRD9thKw6EA6hwpyQ4JcnvJPhBglc3El82_3fPVWYbspxMcavVwj4rKCyviGLnDw2#path=/mail" id="2449">
-    <title>LCOM Email</title>
-  </bookmark>
   <bookmark href="https://outlook.office.com/" id="2510">
     <title>Mail</title>
+  </bookmark>
+  <bookmark href="https://claude.ai/code/cshk_01MpqVd8Ls6P7ouSqdevUZQX29RtZZdeMSan1ZFp8EjDVy" id="2564">
+    <title>Claude Code</title>
   </bookmark>
   <bookmark href="chrome://restart/" id="3011">
     <title>Restart Chrome</title>
   </bookmark>
+  <bookmark href="https://outlook.office.com/owa/?realm=uvmhealth.org&amp;exsvurl=1&amp;ll-cc=1033&amp;modurl=0" id="2512">
+    <title>Mail</title>
+  </bookmark>
   <bookmark href="chrome://settings/downloads" id="3012">
     <title>Downloads Settings</title>
+  </bookmark>
+  <bookmark href="https://console.cloud.google.com/cloud-resource-manager" id="2408">
+    <title>Manage resources – Google Cloud console</title>
   </bookmark>
   <bookmark href="https://chat.google.com/app/home" id="39">
     <title>Chat</title>
   </bookmark>
+  <bookmark href="chrome-extension://fnaicdffflnofjppbagibeoednhnbjhg/dist/html/options.html#/options/17828674254530.7776818635072281" id="2200">
+    <title>Floccus bookmark sync</title>
+  </bookmark>
   <bookmark href="https://www.google.com/travel/flights/saves?hl=en-US&amp;gl=US&amp;gsas=1&amp;authuser=0&amp;curr=USD" id="92">
     <title>Track and Compare Flight Prices - Google Flights</title>
+  </bookmark>
+  <bookmark href="chrome-extension://gjkddcofhiifldbllobcamllmanombji/dist/html/options.html#/options/17828704204280.26632030362925696" id="2204">
+    <title>Edge Floccus bookmark sync</title>
   </bookmark>
   <bookmark href="https://www.google.com/maps/@44.4491356,-73.2177625,15z/data=!3m1!4b1!4m4!7m3!1m1!1s106313984386996392426!2e2?entry=ttu&amp;g_ep=EgoyMDI1MTEwMi4wIKXMDSoASAFQAw%3D%3D" id="93">
     <title>Rashmi Location</title>
   </bookmark>
+  <bookmark href="https://www.usvisascheduling.com/en-US/" id="32">
+    <title>Visa Application Home  · Customer Self-Service</title>
+  </bookmark>
   <bookmark href="https://www.linkedin.com/in/drdkgupta/" id="94">
     <title>LinkedIn</title>
+  </bookmark>
+  <bookmark href="https://www.openevidence.com/visits-home?view=history" id="33">
+    <title>Visits</title>
   </bookmark>
   <bookmark href="https://uvmoffice-my.sharepoint.com/personal/dkgupta_uvm_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fdkgupta%5Fuvm%5Fedu%2FDocuments%2FTo%20Print&amp;ga=1" id="37">
     <title>To Print - OneDrive</title>
   </bookmark>
+  <bookmark href="https://dcvtnny.org/" id="34">
+    <title>DCVTNNY</title>
+  </bookmark>
   <bookmark href="https://outlook.office.com/mail/?realm=med.uvm.edu&amp;login_hint=deepak.gupta@med.uvm.edu" id="2450">
     <title>LCOM Email Outlook</title>
   </bookmark>
+  <bookmark href="https://www.dropbox.com/home/File%20requests?di=left_nav_browse" id="36">
+    <title>File requests - Dropbox</title>
+  </bookmark>
   <bookmark href="chrome-extension://fohimdklhhcpcnpmmichieidclgfdmol/src/options/index.html#storage" id="2476">
     <title>Settings - BookmarkHub</title>
+  </bookmark>
+  <bookmark href="https://login.med.uvm.edu/adfs/ls/?client-request-id=3d6c97ea-191f-49c4-859e-b726f5ae9113&amp;username=&amp;wa=wsignin1.0&amp;wtrealm=urn:federation:MicrosoftOnline&amp;wctx=estsredirect%3D2%26estsrequest%3DrQIIAY2RO2_TUACFc-PEtAFBBa1UplYCMSD5df2IY6lDnAdtIE6ch4SzWI5znTiJe41jJ053JBakMiF1YEBMGRhYipiZOnXuHwBlQkhIjCRiYaNn-HTGo-88JjiaUx6yfwOpNSnWcTjKRuv2T4K7ma3l2_HB3v2vRy_fnT_69fHNvTNw00M9Opp6NOpFC7A3CEN_ojAMjsIxxiMaO45rI9rGHoNnFvMZgEsAFsmsxEtZAUIo8SLMyZIocbTFCTwUcpCyIGQpoSuLVFdAIiXJchZZnOXkutJV8k4tH4UDuAYO3BP0M7np4MAzfTwJz4i4aE_VopHvF0tqgy08sfO-2iwM5tWJ2DBa8VGrxDdytW5sUhz2Nd1sYc1ujJsDXe8X-qWn5ZEb6SGazfOqPisG-U4wfGG5jVJVrMDDekfyRnE2EihY4-ty5TkUsR0GpjYPy-aCuJbDTwS5UuHh4wuCxD46dnuXKbBM3WLTysZGZuv2bmI_8TsF3qdXrpuvlw_q451nH3bPq4tvROIizQzjabtnlFlN9Tq9oM0Ylq9NkXxSLbpuVxtahljRD9thKw6EA6hwpyQ4JcnvJPhBglc3El82_3fPVWYbspxMcavVwj4rKCyviGLnDw2#path=/mail" id="2449">
+    <title>LCOM Email</title>
   </bookmark>
 </folder>
 <folder id="215">
@@ -2278,38 +2278,11 @@
     <bookmark href="https://www.uvm.edu/~eschen/informatics/handbook.html#background" id="720">
       <title>UVM Informatics Handbook</title>
     </bookmark>
-    <bookmark href="https://www.uvm.edu/~eschen/" id="721">
-      <title>Elizabeth S. Chen, PhD</title>
-    </bookmark>
-    <bookmark href="https://vivo.brown.edu/display/isarkar#All" id="722">
-      <title>Sarkar, Neil</title>
-    </bookmark>
-    <bookmark href="https://vivo.brown.edu/display/echen13" id="723">
-      <title>Chen, Elizabeth</title>
-    </bookmark>
-    <bookmark href="https://www.uvm.edu/cems/center-biomedical-innovation" id="724">
-      <title>Center for Biomedical Innovation | College of Engineering and Mathematical Sciences | The University of Vermont</title>
-    </bookmark>
-    <bookmark href="https://www.uvm.edu/cems/ebe/profiles/mike-rosen" id="725">
-      <title>Mike Rosen | Department of Electrical and Biomedical Engineering | The University of Vermont</title>
-    </bookmark>
-    <bookmark href="https://connect.amia.org/communities1/alldiscussions/digestviewerdashboard?communitykey=4c67fb43-826f-4f32-81c2-2094af2a752e" id="726">
-      <title>Clinical Research Informatics</title>
-    </bookmark>
-    <bookmark href="https://connect.amia.org/communities1/alldiscussions/digestviewerdashboard?communitykey=fd86d195-4713-435e-9c75-6f49959fc8b7" id="727">
-      <title>Chief Research Informatics Officer Discussion Forum</title>
-    </bookmark>
-    <bookmark href="https://amia.org/education-events/amia-2023-annual-symposium" id="728">
-      <title>AMIA 2023 Annual Symposium | AMIA - American Medical Informatics Association</title>
-    </bookmark>
-    <bookmark href="https://www.mdclone.com/" id="729">
-      <title>MDClone - The World&amp;#39;s Most Powerful Healthcare Data Platform</title>
-    </bookmark>
-    <bookmark href="https://clinicalarchitecture.com/?utm_campaign=AMIA%202023&amp;utm_source=AMIA%20Website&amp;utm_medium=AMIA%20Corporate%20Partner&amp;utm_content=home%20page" id="730">
-      <title>Clinical Architecture - Healthcare Data Quality and Interoperability Experts</title>
-    </bookmark>
     <bookmark href="https://trinetx.com/" id="731">
       <title>Real-world data for the life sciences and healthcare | TriNetX</title>
+    </bookmark>
+    <bookmark href="https://www.uvm.edu/~eschen/" id="721">
+      <title>Elizabeth S. Chen, PhD</title>
     </bookmark>
     <folder id="732">
       <title>Digital Health</title>
@@ -2335,29 +2308,56 @@
         </bookmark>
       </folder>
     </folder>
+    <bookmark href="https://vivo.brown.edu/display/isarkar#All" id="722">
+      <title>Sarkar, Neil</title>
+    </bookmark>
     <bookmark href="https://ctsi.ucsf.edu/news/ida-sim-phd-md-appointed-inaugural-ucsf-chief-research-informatics-officer-crio" id="733">
       <title>Ida Sim, PhD, MD Appointed Inaugural UCSF Chief Research Informatics Officer (CRIO) | Clinical &amp; Translational Science Institute</title>
+    </bookmark>
+    <bookmark href="https://vivo.brown.edu/display/echen13" id="723">
+      <title>Chen, Elizabeth</title>
     </bookmark>
     <bookmark href="https://blogs.ohsu.edu/researchnews/2018/05/14/david-a-dorr-appointed-chief-research-information-officer/" id="734">
       <title>David A. Dorr appointed chief research information officer | OHSU Research News</title>
     </bookmark>
+    <bookmark href="https://www.uvm.edu/cems/center-biomedical-innovation" id="724">
+      <title>Center for Biomedical Innovation | College of Engineering and Mathematical Sciences | The University of Vermont</title>
+    </bookmark>
     <bookmark href="https://www.regenstrief.org/article/regenstrief-leaders-pioneer-chief-research-information-officer-roles/" id="742">
       <title>Regenstrief leaders pioneer and lead in chief research information officer roles</title>
+    </bookmark>
+    <bookmark href="https://www.uvm.edu/cems/ebe/profiles/mike-rosen" id="725">
+      <title>Mike Rosen | Department of Electrical and Biomedical Engineering | The University of Vermont</title>
     </bookmark>
     <bookmark href="https://www.ohsu.edu/chief-research-information-officer" id="743">
       <title>Office of the Chief Research Information Officer | OHSU</title>
     </bookmark>
+    <bookmark href="https://connect.amia.org/communities1/alldiscussions/digestviewerdashboard?communitykey=4c67fb43-826f-4f32-81c2-2094af2a752e" id="726">
+      <title>Clinical Research Informatics</title>
+    </bookmark>
     <bookmark href="https://news.vumc.org/2023/03/09/osterman-named-associate-vice-president-for-research-informatics/" id="744">
       <title>Osterman named Associate Vice President for Research Informatics | VUMC Reporter | Vanderbilt University</title>
+    </bookmark>
+    <bookmark href="https://connect.amia.org/communities1/alldiscussions/digestviewerdashboard?communitykey=fd86d195-4713-435e-9c75-6f49959fc8b7" id="727">
+      <title>Chief Research Informatics Officer Discussion Forum</title>
     </bookmark>
     <bookmark href="https://www.linkedin.com/in/jonathansilverstein/" id="745">
       <title>Jonathan Silverstein (He/Him) 2nd degree connection2nd Chief Research Informatics Officer UPMC</title>
     </bookmark>
+    <bookmark href="https://amia.org/education-events/amia-2023-annual-symposium" id="728">
+      <title>AMIA 2023 Annual Symposium | AMIA - American Medical Informatics Association</title>
+    </bookmark>
     <bookmark href="https://digital.ahrq.gov/technology/fast-healthcare-interoperability-resources-fhir" id="746">
       <title>SMART/FHIR | Digital Healthcare Research</title>
     </bookmark>
+    <bookmark href="https://www.mdclone.com/" id="729">
+      <title>MDClone - The World&amp;#39;s Most Powerful Healthcare Data Platform</title>
+    </bookmark>
     <bookmark href="https://medschool.cuanschutz.edu/deans-office/cu-med-today/peaksarchives/melissa-haendel-named-chief-research-informatics-officer" id="747">
       <title>Melissa Haendel named Chief Research Informatics Officer</title>
+    </bookmark>
+    <bookmark href="https://clinicalarchitecture.com/?utm_campaign=AMIA%202023&amp;utm_source=AMIA%20Website&amp;utm_medium=AMIA%20Corporate%20Partner&amp;utm_content=home%20page" id="730">
+      <title>Clinical Architecture - Healthcare Data Quality and Interoperability Experts</title>
     </bookmark>
   </folder>
 </folder>
