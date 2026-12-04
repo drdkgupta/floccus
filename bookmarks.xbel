@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :3017: for Floccus bookmark sync browser extension -->
+<!--- highestId :3018: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Carey</title>
@@ -256,6 +256,9 @@
   </bookmark>
   <bookmark href="https://www.livenewsnow.com/american/msnbc-live-stream.html" id="29">
     <title>MSNBC Live Stream Watch Online for free - MS Now Online</title>
+  </bookmark>
+  <bookmark href="https://www.youtube.com/watch?v=m0rgLrMTN0U" id="3018">
+    <title>NBC Live</title>
   </bookmark>
 </folder>
 <folder id="5">
