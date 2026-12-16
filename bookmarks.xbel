@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :5292: for Floccus bookmark sync browser extension -->
+<!--- highestId :5293: for Floccus bookmark sync browser extension -->
 
 <folder id="3023">
   <title>Carey</title>
@@ -226,6 +226,9 @@
   </bookmark>
   <bookmark href="https://www.openevidence.com/patients/8c614dfc-d503-4f03-bd16-dd2feecda007" id="3154">
     <title>Patient Details | OpenEvidence</title>
+  </bookmark>
+  <bookmark href="https://www.openevidence.com/dotflows" id="5293">
+    <title>Dotflows | OpenEvidence</title>
   </bookmark>
 </folder>
 <folder id="3020">
