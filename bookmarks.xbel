@@ -194,11 +194,11 @@
 </folder>
 <folder id="3021">
   <title>OE</title>
-  <bookmark href="https://www.openevidence.com/" id="3036">
-    <title>OpenEvidence</title>
-  </bookmark>
   <bookmark href="https://www.openevidence.com/visits-home?view=history" id="3035">
     <title>Visits</title>
+  </bookmark>
+  <bookmark href="https://www.openevidence.com/" id="3036">
+    <title>OpenEvidence</title>
   </bookmark>
   <bookmark href="https://www.openevidence.com/visits-home?view=templates" id="3037">
     <title>Templates</title>
