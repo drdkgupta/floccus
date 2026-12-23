@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :5295: for Floccus bookmark sync browser extension -->
+<!--- highestId :5297: for Floccus bookmark sync browser extension -->
 
 <folder id="3023">
   <title>Carey</title>
@@ -6693,6 +6693,9 @@
     </folder>
     <folder id="5039">
       <title>CI Team</title>
+      <bookmark href="https://fahc.sharepoint.com/:x:/t/EpicClinicalTeam/cQq8VNccqvzHS5VJAGsMOfE1EgUDPTRbmmc5OxJ1erarErXNiA?isSPOFile=1&amp;ovuser=5fc09f37-dc5a-4893-95c0-ae3bb5ef18df%2CDeepak.Gupta%40uvmhealth.org&amp;clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNjExMzAwODcyMSIsIkhhc0ZlZGVyYXRlZFVzZXIiOnRydWV9" id="5296">
+        <title>FY27 OKRs and Goals.xlsx</title>
+      </bookmark>
       <bookmark href="https://uvmhealth.service-now.com/now/nav/ui/classic/params/target/%24vtb.do%3Fsysparm_board%3D158ab3f31b27e15042b8dac4bd4bcb81?ct=1791559394980" id="5104">
         <title>VTB: IT Clinical Informatics SAFe stories by State | UVMHN | ServiceNow</title>
       </bookmark>
@@ -6755,6 +6758,9 @@
       </bookmark>
       <bookmark href="https://fahc.sharepoint.com/:p:/r/teams/SprintOptimizationTeam/_layouts/15/Doc.aspx?sourcedoc=%7BFE981AA8-42BA-49EA-9615-9BF2C030623F%7D&amp;file=UVMHN%20CI%20slides.pptx&amp;action=edit&amp;mobileredirect=true" id="5254">
         <title>UVMHN CI slides.pptx</title>
+      </bookmark>
+      <bookmark href="https://fahc.sharepoint.com/:w:/t/EpicClinicalTeam-NetworkMDCI/IQDU7SDA5w3YQZGucw9y3iaAATwfB9pi3b6YI0pHAbLyAhU?e=DPDCzB" id="5297">
+        <title>DCI growth opportunities.docx</title>
       </bookmark>
     </folder>
     <folder id="5040">
