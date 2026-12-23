@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :5297: for Floccus bookmark sync browser extension -->
+<!--- highestId :5298: for Floccus bookmark sync browser extension -->
 
 <folder id="3023">
   <title>Carey</title>
@@ -6755,6 +6755,9 @@
       </bookmark>
       <bookmark href="https://fahc.sharepoint.com/:p:/r/teams/SprintOptimizationTeam/_layouts/15/Doc.aspx?sourcedoc=%7BFE981AA8-42BA-49EA-9615-9BF2C030623F%7D&amp;file=UVMHN%20CI%20slides.pptx&amp;action=edit&amp;mobileredirect=true" id="5254">
         <title>UVMHN CI slides.pptx</title>
+      </bookmark>
+      <bookmark href="https://fahc.sharepoint.com/:x:/t/EpicClinicalTeam/cQq8VNccqvzHS5VJAGsMOfE1EgUDPTRbmmc5OxJ1erarErXNiA?isSPOFile=1&amp;ovuser=5fc09f37-dc5a-4893-95c0-ae3bb5ef18df%2CDeepak.Gupta%40uvmhealth.org&amp;wdExp=TEAMS-TREATMENT&amp;web=1&amp;clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNjExMzAwODcyMSIsIkhhc0ZlZGVyYXRlZFVzZXIiOnRydWV9" id="5298">
+        <title>FY27 OKRs and Goals.xlsx</title>
       </bookmark>
     </folder>
     <folder id="5040">
