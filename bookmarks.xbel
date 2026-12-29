@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :5301: for Floccus bookmark sync browser extension -->
+<!--- highestId :5302: for Floccus bookmark sync browser extension -->
 
 <folder id="3023">
   <title>Carey</title>
@@ -233,6 +233,9 @@
   <bookmark href="https://www.youtube.com/" id="3025">
     <title>Landing</title>
   </bookmark>
+  <bookmark href="https://www.youtube.com/watch?v=gmSty9uJ7o4" id="5302">
+    <title>LIVE: NBC News NOW - Dec. 29 - YouTube</title>
+  </bookmark>
   <bookmark href="https://www.youtube.com/playlist?list=WL" id="3026">
     <title>Watch later - YouTube</title>
   </bookmark>
@@ -245,20 +248,11 @@
   <bookmark href="https://www.youtube.com/feed/subscriptions" id="3029">
     <title>Subscriptions - YouTube</title>
   </bookmark>
-  <bookmark href="https://www.youtube.com/watch?v=iipR5yUp36o" id="3030">
-    <title>ABC Live</title>
-  </bookmark>
-  <bookmark href="https://www.youtube.com/watch?v=zC06mPdXEVk" id="3031">
-    <title>NBC Live</title>
-  </bookmark>
   <bookmark href="https://serieshd.watch/" id="3032">
     <title>Watch Series Online free | Streaming Movies Online HD</title>
   </bookmark>
   <bookmark href="https://www.livenewsnow.com/american/msnbc-live-stream.html" id="3033">
     <title>MSNBC Live Stream Watch Online for free - MS Now Online</title>
-  </bookmark>
-  <bookmark href="https://www.youtube.com/watch?v=m0rgLrMTN0U" id="3034">
-    <title>NBC Live</title>
   </bookmark>
 </folder>
 <folder id="3321">
